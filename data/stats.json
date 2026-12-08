@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-08T02:07:19.628Z",
+  "updated": "2026-12-08T13:19:12.294Z",
   "player": {
     "name": "LoomBoom",
     "avatar": "https://avatars.steamstatic.com/9e8af0555fb3fccfbf72c94ccf72d9da34206af7_full.jpg",
     "url": "https://steamcommunity.com/id/LoomBoom/",
     "online": true,
-    "playing": "Counter-Strike 2",
+    "playing": null,
     "level": 25
   },
   "library": {
     "count": 54,
-    "hours": 7402.6
+    "hours": 7402.8
   },
   "tracked": [
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "hours": 6715.1,
-      "hours2w": 68.7
+      "hours": 6715.3,
+      "hours2w": 68.8
     },
     {
       "appid": 1966720,
@@ -30,13 +30,13 @@
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "hours2w": 68.7,
-      "hours": 6715.1
+      "hours2w": 68.8,
+      "hours": 6715.3
     },
     {
       "appid": 1623730,
       "name": "Palworld",
-      "hours2w": 32.3,
+      "hours2w": 30.6,
       "hours": 133.7
     },
     {
@@ -59,126 +59,19 @@
     }
   ],
   "cs": {
-    "kills": 188569,
-    "deaths": 168636,
-    "headshots": 79540,
-    "shotsFired": 3225639,
+    "kills": 188649,
+    "deaths": 168682,
+    "headshots": 79572,
+    "shotsFired": 3226621,
     "shotsHit": 333517,
-    "roundsWon": 101051,
-    "roundsPlayed": 194786,
-    "matchesWon": 5136,
-    "matchesPlayed": 10155,
-    "mvps": 33138,
-    "damage": 26870046
+    "roundsWon": 101086,
+    "roundsPlayed": 194854,
+    "matchesWon": 5137,
+    "matchesPlayed": 10157,
+    "mvps": 33146,
+    "damage": 26881033
   },
-  "leetify": {
-    "url": "https://leetify.com/app/profile/76561199030446550",
-    "premier": 21330,
-    "leetifyRating": 4.68,
-    "faceitLevel": 10,
-    "faceitElo": 2184,
-    "wingman": 18,
-    "renown": null,
-    "winrate": 0.4667,
-    "totalMatches": 3484,
-    "rating": {
-      "aim": 82.8944,
-      "positioning": 84.3752,
-      "utility": 54.8901,
-      "clutch": 0.137,
-      "opening": 0.0827
-    },
-    "recent": [
-      {
-        "date": "2026-12-08T01:02:51.000Z",
-        "map": "de_vertigo",
-        "source": "esplay",
-        "outcome": "loss",
-        "score": [
-          14,
-          16
-        ],
-        "rating": 0.0567
-      },
-      {
-        "date": "2026-12-07T23:37:55.000Z",
-        "map": "de_anubis",
-        "source": "esplay",
-        "outcome": "win",
-        "score": [
-          19,
-          17
-        ],
-        "rating": 0.0247
-      },
-      {
-        "date": "2026-12-07T19:08:45.000Z",
-        "map": "de_vertigo",
-        "source": "esplay",
-        "outcome": "loss",
-        "score": [
-          17,
-          19
-        ],
-        "rating": 0.0464
-      },
-      {
-        "date": "2026-12-06T23:51:01.000Z",
-        "map": "de_anubis",
-        "source": "esplay",
-        "outcome": "loss",
-        "score": [
-          9,
-          13
-        ],
-        "rating": 0.1247
-      },
-      {
-        "date": "2026-12-06T23:11:03.000Z",
-        "map": "de_vertigo",
-        "source": "esplay",
-        "outcome": "loss",
-        "score": [
-          4,
-          13
-        ],
-        "rating": 0.01
-      },
-      {
-        "date": "2026-12-06T21:27:55.000Z",
-        "map": "de_inferno",
-        "source": "esplay",
-        "outcome": "loss",
-        "score": [
-          8,
-          13
-        ],
-        "rating": -0.088
-      },
-      {
-        "date": "2026-12-06T20:35:40.000Z",
-        "map": "de_ancient",
-        "source": "esplay",
-        "outcome": "loss",
-        "score": [
-          11,
-          13
-        ],
-        "rating": -0.0137
-      },
-      {
-        "date": "2026-12-06T19:51:59.000Z",
-        "map": "de_anubis",
-        "source": "esplay",
-        "outcome": "loss",
-        "score": [
-          8,
-          13
-        ],
-        "rating": -0.0016
-      }
-    ]
-  },
+  "leetify": null,
   "faceit": {
     "nickname": "LoomBoom",
     "url": "https://www.faceit.com/sv/players/LoomBoom",
@@ -363,7 +256,7 @@
         "appid": 730,
         "name": "Counter-Strike 2",
         "achievements": 1,
-        "hours": 6715.1
+        "hours": 6715.3
       }
     ]
   },
