@@ -646,5 +646,17 @@
     "chess_rapid": 571,
     "chess_blitz": 516,
     "chess_daily": 730
+  },
+  {
+    "730": 6715.1,
+    "1966720": 227.7,
+    "date": "2026-12-08",
+    "premier": 21330,
+    "faceitElo": 2028,
+    "perfect": 10,
+    "esplayRating": 1883,
+    "chess_rapid": 571,
+    "chess_blitz": 516,
+    "chess_daily": 730
   }
 ]
