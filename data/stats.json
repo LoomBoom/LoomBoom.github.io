@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T10:18:57.472Z",
+  "updated": "2026-12-12T04:15:53.413Z",
   "player": {
     "name": "LoomBoom",
     "avatar": "https://avatars.steamstatic.com/9e8af0555fb3fccfbf72c94ccf72d9da34206af7_full.jpg",
@@ -10,14 +10,14 @@
   },
   "library": {
     "count": 54,
-    "hours": 7422.9
+    "hours": 7423.5
   },
   "tracked": [
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "hours": 6734.9,
-      "hours2w": 79.1
+      "hours": 6735.5,
+      "hours2w": 74.3
     },
     {
       "appid": 1966720,
@@ -30,13 +30,13 @@
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "hours2w": 79.1,
-      "hours": 6734.9
+      "hours2w": 74.3,
+      "hours": 6735.5
     },
     {
       "appid": 1623730,
       "name": "Palworld",
-      "hours2w": 16.9,
+      "hours2w": 13,
       "hours": 133.7
     },
     {
@@ -59,17 +59,17 @@
     }
   ],
   "cs": {
-    "kills": 189071,
-    "deaths": 168949,
-    "headshots": 79735,
-    "shotsFired": 3231450,
+    "kills": 189093,
+    "deaths": 168967,
+    "headshots": 79743,
+    "shotsFired": 3231778,
     "shotsHit": 333517,
-    "roundsWon": 101259,
-    "roundsPlayed": 195185,
+    "roundsWon": 101270,
+    "roundsPlayed": 195208,
     "matchesWon": 5145,
     "matchesPlayed": 10171,
-    "mvps": 33203,
-    "damage": 26940662
+    "mvps": 33207,
+    "damage": 26943577
   },
   "leetify": null,
   "faceit": {
@@ -256,7 +256,7 @@
         "appid": 730,
         "name": "Counter-Strike 2",
         "achievements": 1,
-        "hours": 6734.9
+        "hours": 6735.5
       }
     ]
   },
@@ -265,17 +265,17 @@
     "username": "LoomBoom",
     "url": "https://esplay.com/loomboom",
     "level": 129,
-    "rating": 1908,
-    "matches": 2639,
+    "rating": 1891,
+    "matches": 2640,
     "wins": 1339,
-    "losses": 1300,
+    "losses": 1301,
     "ties": 0,
-    "kills": 46913,
-    "deaths": 37239,
-    "assists": 11769,
-    "headshots": 20806,
-    "rounds": 57881,
-    "damage": 5055087,
+    "kills": 46935,
+    "deaths": 37253,
+    "assists": 11771,
+    "headshots": 20814,
+    "rounds": 57904,
+    "damage": 5057080,
     "longestStreak": 0,
     "clips": 0,
     "maps": [
@@ -309,10 +309,10 @@
       },
       {
         "map_id": 5,
-        "kills": 4465,
-        "deaths": 3955,
+        "kills": 4487,
+        "deaths": 3969,
         "wins": 117,
-        "losses": 165
+        "losses": 166
       },
       {
         "map_id": 6,
@@ -395,51 +395,51 @@
     "weapons": [
       {
         "weapon_id": 28,
-        "kills": 17263,
-        "deaths": 12677,
-        "headshots": 8921,
-        "shots": 354308,
-        "hits": 55104
+        "kills": 17274,
+        "deaths": 12682,
+        "headshots": 8925,
+        "shots": 354571,
+        "hits": 55134
       },
       {
         "weapon_id": 41,
-        "kills": 7439,
+        "kills": 7442,
         "deaths": 4509,
-        "headshots": 2779,
-        "shots": 136313,
-        "hits": 26753
+        "headshots": 2780,
+        "shots": 136345,
+        "hits": 26760
       },
       {
         "weapon_id": 30,
-        "kills": 7222,
-        "deaths": 3542,
+        "kills": 7225,
+        "deaths": 3544,
         "headshots": 620,
-        "shots": 20501,
-        "hits": 8040
+        "shots": 20505,
+        "hits": 8043
       },
       {
         "weapon_id": 5,
-        "kills": 2408,
+        "kills": 2410,
         "deaths": 2293,
         "headshots": 1818,
-        "shots": 43492,
-        "hits": 7878
+        "shots": 43523,
+        "hits": 7881
       },
       {
         "weapon_id": 4,
         "kills": 2222,
-        "deaths": 2350,
+        "deaths": 2351,
         "headshots": 1873,
-        "shots": 32915,
-        "hits": 6937
+        "shots": 32928,
+        "hits": 6940
       },
       {
         "weapon_id": 10,
-        "kills": 2207,
-        "deaths": 3924,
-        "headshots": 1331,
-        "shots": 25341,
-        "hits": 5791
+        "kills": 2209,
+        "deaths": 3929,
+        "headshots": 1333,
+        "shots": 25356,
+        "hits": 5796
       },
       {
         "weapon_id": 18,
@@ -477,28 +477,28 @@
     "clutches": [
       {
         "opponents": 2,
-        "success": 451,
-        "fails": 1664
+        "success": 452,
+        "fails": 1665
       },
       {
         "opponents": 3,
         "success": 126,
-        "fails": 2208
+        "fails": 2209
       },
       {
         "opponents": 4,
         "success": 38,
-        "fails": 1936
+        "fails": 1938
       },
       {
         "opponents": 5,
         "success": 8,
-        "fails": 944
+        "fails": 945
       }
     ],
     "entry": {
-      "kills": 6406,
-      "deaths": 4578
+      "kills": 6408,
+      "deaths": 4579
     },
     "history": [
       {
@@ -569,51 +569,51 @@
       },
       {
         "month": "202612",
-        "elo": 1921.7,
+        "elo": 1921.4754098360656,
         "eloMin": 1847,
         "eloMax": 1989,
-        "kd": 1.5981941309255079,
-        "adr": 107.65846383296048,
-        "hs": 0.3862994350282486,
-        "entry": 0.7185430463576159,
-        "matches": 60
+        "kd": 1.5977777777777777,
+        "adr": 107.30425219941348,
+        "hs": 0.3859527121001391,
+        "entry": 0.7180327868852459,
+        "matches": 61
       }
     ],
     "recent": {
-      "wins": 14,
-      "losses": 16,
+      "wins": 13,
+      "losses": 17,
       "ties": 0,
       "kills": 693,
-      "deaths": 435,
-      "headshots": 253,
-      "assists": 132,
+      "deaths": 434,
+      "headshots": 252,
+      "assists": 129,
       "clutches": 8,
       "rounds": 660,
-      "damage_dealt": 69438,
+      "damage_dealt": 69078,
       "hitgroup_hits": [
         {
           "hitgroup": 0,
-          "hits": 1091
+          "hits": 1094
         },
         {
           "hitgroup": 1,
-          "hits": 1571
+          "hits": 1582
         },
         {
           "hitgroup": 2,
-          "hits": 3822
+          "hits": 3848
         },
         {
           "hitgroup": 3,
-          "hits": 1347
+          "hits": 1355
         },
         {
           "hitgroup": 4,
-          "hits": 295
+          "hits": 296
         },
         {
           "hitgroup": 5,
-          "hits": 677
+          "hits": 682
         },
         {
           "hitgroup": 6,
@@ -621,7 +621,7 @@
         },
         {
           "hitgroup": 7,
-          "hits": 248
+          "hits": 250
         },
         {
           "hitgroup": 8,
@@ -630,10 +630,6 @@
       ]
     },
     "activity": [
-      [
-        "2025-12-12",
-        5
-      ],
       [
         "2025-12-15",
         2
@@ -1769,11 +1765,15 @@
       [
         "2026-12-11",
         1
+      ],
+      [
+        "2026-12-12",
+        1
       ]
     ],
     "records": {},
     "modes": {
-      "mm": 2123,
+      "mm": 2124,
       "gather": 479,
       "tournament": 37,
       "gathersCreated": 38
