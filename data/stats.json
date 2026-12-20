@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-20T13:25:14.238Z",
+  "updated": "2026-12-20T18:28:29.114Z",
   "player": {
     "name": "LoomBoom",
     "avatar": "https://avatars.steamstatic.com/9e8af0555fb3fccfbf72c94ccf72d9da34206af7_full.jpg",
     "url": "https://steamcommunity.com/id/LoomBoom/",
-    "online": false,
+    "online": true,
     "playing": null,
     "level": 25
   },
@@ -17,7 +17,7 @@
       "appid": 730,
       "name": "Counter-Strike 2",
       "hours": 6793.5,
-      "hours2w": 88.9
+      "hours2w": 88.7
     },
     {
       "appid": 1966720,
@@ -30,7 +30,7 @@
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "hours2w": 88.9,
+      "hours2w": 88.7,
       "hours": 6793.5
     },
     {
