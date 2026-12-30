@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T18:53:38.656Z",
+  "updated": "2026-12-30T00:44:04.828Z",
   "player": {
     "name": "LoomBoom",
     "avatar": "https://avatars.steamstatic.com/9e8af0555fb3fccfbf72c94ccf72d9da34206af7_full.jpg",
@@ -10,14 +10,14 @@
   },
   "library": {
     "count": 55,
-    "hours": 7513.9
+    "hours": 7518.4
   },
   "tracked": [
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "hours": 6820.1,
-      "hours2w": 58.2
+      "hours": 6824.6,
+      "hours2w": 57.6
     },
     {
       "appid": 1966720,
@@ -30,19 +30,19 @@
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "hours2w": 58.2,
-      "hours": 6820.1
+      "hours2w": 57.6,
+      "hours": 6824.6
     },
     {
       "appid": 728880,
       "name": "Overcooked! 2",
-      "hours2w": 1.6,
+      "hours2w": 1.1,
       "hours": 33.5
     },
     {
       "appid": 2806540,
       "name": "Travellin Cats Advent Calendar",
-      "hours2w": 0.9,
+      "hours2w": 0.8,
       "hours": 2.2
     },
     {
@@ -262,7 +262,7 @@
         "appid": 730,
         "name": "Counter-Strike 2",
         "achievements": 1,
-        "hours": 6820.1
+        "hours": 6824.6
       }
     ]
   },
@@ -271,17 +271,17 @@
     "username": "LoomBoom",
     "url": "https://esplay.com/loomboom",
     "level": 133,
-    "rating": 1882,
-    "matches": 2710,
-    "wins": 1376,
-    "losses": 1334,
+    "rating": 1887,
+    "matches": 2715,
+    "wins": 1379,
+    "losses": 1336,
     "ties": 0,
-    "kills": 48286,
-    "deaths": 38187,
-    "assists": 12045,
-    "headshots": 21398,
-    "rounds": 59323,
-    "damage": 5196831,
+    "kills": 48407,
+    "deaths": 38262,
+    "assists": 12071,
+    "headshots": 21454,
+    "rounds": 59438,
+    "damage": 5209570,
     "longestStreak": 0,
     "clips": 0,
     "maps": [
@@ -315,23 +315,23 @@
       },
       {
         "map_id": 5,
-        "kills": 4576,
-        "deaths": 4051,
+        "kills": 4601,
+        "deaths": 4066,
         "wins": 118,
-        "losses": 170
+        "losses": 171
       },
       {
         "map_id": 6,
-        "kills": 9379,
-        "deaths": 7166,
+        "kills": 9401,
+        "deaths": 7184,
         "wins": 265,
-        "losses": 248
+        "losses": 249
       },
       {
         "map_id": 7,
-        "kills": 13678,
-        "deaths": 9426,
-        "wins": 416,
+        "kills": 13729,
+        "deaths": 9454,
+        "wins": 418,
         "losses": 262
       },
       {
@@ -343,9 +343,9 @@
       },
       {
         "map_id": 9,
-        "kills": 1619,
-        "deaths": 1462,
-        "wins": 44,
+        "kills": 1642,
+        "deaths": 1476,
+        "wins": 45,
         "losses": 55
       },
       {
@@ -401,67 +401,67 @@
     "weapons": [
       {
         "weapon_id": 28,
-        "kills": 17715,
-        "deaths": 12963,
-        "headshots": 9160,
-        "shots": 362945,
-        "hits": 56482
+        "kills": 17769,
+        "deaths": 12990,
+        "headshots": 9187,
+        "shots": 363765,
+        "hits": 56639
       },
       {
         "weapon_id": 41,
-        "kills": 7647,
-        "deaths": 4632,
-        "headshots": 2856,
-        "shots": 140141,
-        "hits": 27521
+        "kills": 7668,
+        "deaths": 4640,
+        "headshots": 2861,
+        "shots": 140459,
+        "hits": 27598
       },
       {
         "weapon_id": 30,
-        "kills": 7559,
-        "deaths": 3687,
-        "headshots": 642,
-        "shots": 21305,
-        "hits": 8399
+        "kills": 7578,
+        "deaths": 3697,
+        "headshots": 645,
+        "shots": 21350,
+        "hits": 8422
       },
       {
         "weapon_id": 5,
-        "kills": 2481,
-        "deaths": 2340,
-        "headshots": 1873,
-        "shots": 44580,
-        "hits": 8093
+        "kills": 2483,
+        "deaths": 2344,
+        "headshots": 1875,
+        "shots": 44612,
+        "hits": 8098
       },
       {
         "weapon_id": 4,
-        "kills": 2285,
-        "deaths": 2408,
-        "headshots": 1930,
-        "shots": 33736,
-        "hits": 7112
+        "kills": 2290,
+        "deaths": 2412,
+        "headshots": 1935,
+        "shots": 33804,
+        "hits": 7126
       },
       {
         "weapon_id": 10,
-        "kills": 2279,
-        "deaths": 4040,
-        "headshots": 1384,
-        "shots": 25974,
-        "hits": 5944
+        "kills": 2284,
+        "deaths": 4044,
+        "headshots": 1389,
+        "shots": 26000,
+        "hits": 5954
       },
       {
         "weapon_id": 18,
-        "kills": 1658,
-        "deaths": 1275,
-        "headshots": 789,
-        "shots": 41591,
-        "hits": 9335
+        "kills": 1659,
+        "deaths": 1277,
+        "headshots": 790,
+        "shots": 41636,
+        "hits": 9345
       },
       {
         "weapon_id": 16,
-        "kills": 1492,
+        "kills": 1494,
         "deaths": 1013,
-        "headshots": 653,
-        "shots": 39865,
-        "hits": 7964
+        "headshots": 654,
+        "shots": 39886,
+        "hits": 7974
       },
       {
         "weapon_id": 27,
@@ -483,28 +483,28 @@
     "clutches": [
       {
         "opponents": 2,
-        "success": 464,
-        "fails": 1691
+        "success": 466,
+        "fails": 1699
       },
       {
         "opponents": 3,
-        "success": 129,
-        "fails": 2258
+        "success": 130,
+        "fails": 2265
       },
       {
         "opponents": 4,
         "success": 38,
-        "fails": 1989
+        "fails": 1992
       },
       {
         "opponents": 5,
         "success": 8,
-        "fails": 963
+        "fails": 965
       }
     ],
     "entry": {
-      "kills": 6643,
-      "deaths": 4713
+      "kills": 6656,
+      "deaths": 4720
     },
     "history": [
       {
@@ -575,59 +575,59 @@
       },
       {
         "month": "202612",
-        "elo": 1911.679389312977,
+        "elo": 1910.4779411764705,
         "eloMin": 1821,
         "eloMax": 1989,
-        "kd": 1.5207197382769901,
-        "adr": 102.80776140855193,
-        "hs": 0.4083901039799211,
-        "entry": 0.6735905044510386,
-        "matches": 131
+        "kd": 1.5243583027763228,
+        "adr": 103.12387853692202,
+        "hs": 0.4106529209621993,
+        "entry": 0.6729106628242075,
+        "matches": 136
       }
     ],
     "recent": {
-      "wins": 16,
-      "losses": 14,
+      "wins": 17,
+      "losses": 13,
       "ties": 0,
-      "kills": 567,
-      "deaths": 391,
-      "headshots": 268,
-      "assists": 121,
-      "clutches": 4,
-      "rounds": 595,
-      "damage_dealt": 58884,
+      "kills": 596,
+      "deaths": 392,
+      "headshots": 284,
+      "assists": 125,
+      "clutches": 6,
+      "rounds": 604,
+      "damage_dealt": 61964,
       "hitgroup_hits": [
         {
           "hitgroup": 0,
-          "hits": 1582
+          "hits": 1632
         },
         {
           "hitgroup": 1,
-          "hits": 2294
+          "hits": 2359
         },
         {
           "hitgroup": 2,
-          "hits": 5502
+          "hits": 5660
         },
         {
           "hitgroup": 3,
-          "hits": 1918
+          "hits": 1978
         },
         {
           "hitgroup": 4,
-          "hits": 420
+          "hits": 430
         },
         {
           "hitgroup": 5,
-          "hits": 978
+          "hits": 1003
         },
         {
           "hitgroup": 6,
-          "hits": 305
+          "hits": 321
         },
         {
           "hitgroup": 7,
-          "hits": 393
+          "hits": 405
         },
         {
           "hitgroup": 8,
@@ -636,10 +636,6 @@
       ]
     },
     "activity": [
-      [
-        "2025-12-30",
-        2
-      ],
       [
         "2026-01-02",
         1
@@ -1786,12 +1782,16 @@
       ],
       [
         "2026-12-29",
+        5
+      ],
+      [
+        "2026-12-30",
         1
       ]
     ],
     "records": {},
     "modes": {
-      "mm": 2194,
+      "mm": 2199,
       "gather": 479,
       "tournament": 37,
       "gathersCreated": 38
