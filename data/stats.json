@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T17:29:50.665Z",
+  "updated": "2027-01-01T23:45:06.414Z",
   "player": {
     "name": "LoomBoom",
     "avatar": "https://avatars.steamstatic.com/9e8af0555fb3fccfbf72c94ccf72d9da34206af7_full.jpg",
@@ -17,7 +17,7 @@
       "appid": 730,
       "name": "Counter-Strike 2",
       "hours": 6835.1,
-      "hours2w": 53.2
+      "hours2w": 49.3
     },
     {
       "appid": 1966720,
@@ -30,7 +30,7 @@
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "hours2w": 53.2,
+      "hours2w": 49.3,
       "hours": 6835.1
     },
     {
@@ -630,10 +630,6 @@
       ]
     },
     "activity": [
-      [
-        "2026-01-02",
-        1
-      ],
       [
         "2026-01-03",
         6
